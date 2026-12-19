@@ -1,5 +1,16 @@
 <p align="center"><img src="assets/terminal.svg" alt="Gaster terminal-style introduction card" width="880"></p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2200&pause=1400&color=7EE787&background=0D1117&center=true&vCenter=true&width=760&height=130&lines=Gaster+%C2%B7+Architect+%40+VeriLens+%C2%B7+%E6%98%8E%E9%89%B4;backend+systems+%C2%B7+image+forensics+%C2%B7+frontend;issue+%E2%86%92+contract+%E2%86%92+split+%E2%86%92+pr+%E2%86%92+review+%E2%86%92+test+%E2%86%92+merge;build+small+%C2%B7+verify+each+piece+%C2%B7+keep+it+traceable" alt="Typing lines: Gaster · Architect @ VeriLens · 明鉴; backend systems · image forensics · frontend; issue → contract → split → pr → review → test → merge; build small · verify each piece · keep it traceable" width="760" height="130">
+</p>
+
+<p align="center">
+  <img alt="CLASS | ARCHITECT" src="https://img.shields.io/badge/CLASS-ARCHITECT-7EE787?style=for-the-badge&amp;labelColor=0d1117">
+  <img alt="GUILD | VERILENS" src="https://img.shields.io/badge/GUILD-VERILENS-58A6FF?style=for-the-badge&amp;labelColor=0d1117">
+  <img alt="FOCUS | EVIDENCE SCREENING" src="https://img.shields.io/badge/FOCUS-EVIDENCE%20SCREENING-FFA657?style=for-the-badge&amp;labelColor=0d1117">
+  <img alt="STATUS | OPEN TO COLLAB" src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLAB-3FB950?style=for-the-badge&amp;labelColor=0d1117">
+</p>
+
 ## $ cat about
 
 ```
@@ -25,6 +36,11 @@ deployment, Git for every change. How I work with my team is the next section.
 ```
 
 ## $ cat workflow
+
+<p align="center"><img src="assets/quest-board.svg" alt="Quest board of the workflow: 01 issue, 02 contract, 03 split, 04 pr, 05 review, 06 test, 07 merge" width="880"></p>
+
+<details>
+<summary><code>$ cat workflow --full</code> · 中英全文 / full text</summary>
 
 ```
 # 下面是我和团队配合时的默认流程，从上到下依次走，每一步的产出是下一步的输入。
@@ -64,28 +80,31 @@ deployment, Git for every change. How I work with my team is the next section.
    updated, and every step stays traceable.
 ```
 
+</details>
+
 ## $ ls ./projects
 
-- **SplitWay** — 小团体出行拼伴与共享费用结算平台（Vue 3 + FastAPI + PostgreSQL）。
-  *Trip companion matching and shared-cost settlement for small groups.* · 公开仓库 / public repo
-
-- **VeriLens · 明鉴** — 域感知的多内核图像证据筛查与归档平台。
-  *Domain-aware, multi-kernel image evidence screening and archiving platform.* · 角色 / role: Project Lead & Architect
-
-- **HarmonyAI · 和鸣** — 知识驱动的可解释多智能体音乐疗愈平台。
-  *Knowledge-driven, explainable multi-agent music therapy platform.* · 角色 / role: Medical Knowledge Engineer
+| QUEST | 说明 | ROLE |
+| --- | --- | --- |
+| **SplitWay** | 小团体出行拼伴与共享费用结算平台（Vue 3 + FastAPI + PostgreSQL）。<br>*Trip companion matching and shared-cost settlement for small groups.* | 公开仓库 / public repo |
+| **VeriLens · 明鉴** | 域感知的多内核图像证据筛查与归档平台。<br>*Domain-aware, multi-kernel image evidence screening and archiving platform.* | Project Lead &amp; Architect |
+| **HarmonyAI · 和鸣** | 知识驱动的可解释多智能体音乐疗愈平台。<br>*Knowledge-driven, explainable multi-agent music therapy platform.* | Medical Knowledge Engineer |
 
 ## $ cat stack
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-41B883?style=flat-square&logo=vuedotjs&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,vue,postgres,pytorch,docker,linux,git&amp;theme=dark" alt="Python, FastAPI, Vue 3, PostgreSQL, PyTorch, Docker, Linux, Git">
+</p>
+
+```
+python · fastapi · vue · postgresql · pytorch · docker · linux · git
+```
+
+## $ cat stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUXIANG-XIAO123&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8" alt="Most used languages across public repositories" height="170">
+  <img src="https://streak-stats.demolab.com?user=YUXIANG-XIAO123&amp;theme=github-dark-blue&amp;hide_border=true&amp;locale=zh_Hans" alt="Contribution streak" height="170">
 </p>
 
 ## $ cat contact

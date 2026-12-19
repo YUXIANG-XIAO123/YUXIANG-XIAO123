@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="Quest board: seven stages from issue to merge">
+  <title>Gaster — quest board: issue → contract → split → pr → review → test → merge</title>
+  <defs>
+    <style type="text/css"><![CDATA[
+      text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Noto Sans Mono CJK SC", "Noto Sans CJK SC", "Microsoft YaHei", monospace;
+        font-size: 12px;
+        fill: #c9d1d9;
+      }
+      .hdr  { font-size: 12.5px; }
+      .idx  { font-size: 10px; letter-spacing: 1.4px; }
+      .name { font-size: 11.5px; letter-spacing: .6px; }
+      .note { font-size: 11.5px; fill: #8b949e; }
+      .cap  { font-size: 10.5px; fill: #7d8590; }
+
+      .tile { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+
+      /* Each stage tile is fully drawn without the animation. The glow layer only
+         lifts its stroke opacity from .35 to 1 when the player arrives, so the
+         board stays readable when motion is reduced or the animation is pending. */
+      .halo {
+        fill: none;
+        stroke-width: 1.4;
+        opacity: .35;
+        animation: tile-glow 10.5s linear infinite;
+      }
+      @keyframes tile-glow {
+        0%   { opacity: .35; }
+        3%   { opacity: 1; }
+        9.5% { opacity: 1; }
+        15%  { opacity: .35; }
+        100% { opacity: .35; }
+      }
+
+      /* Player sprite jumps one tile every 1.75s: six jumps over the 756px span
+         that separates the first and last tile centre, matching the 10.5s glow
+         cycle. Negative delays put every tile at its own point in that cycle. */
+      .player { animation: quest-walk 10.5s steps(6, end) infinite; }
+      @keyframes quest-walk {
+        from { transform: translateX(0px); }
+        to   { transform: translateX(756px); }
+      }
+      .pbody { fill: #7ee787; animation: player-breathe 1.6s linear infinite; }
+      @keyframes player-breathe {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: .55; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .halo   { animation: none; opacity: .35; }
+        .player { animation: none; }
+        .pbody  { animation: none; opacity: 1; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- board body -->
+  <rect x="1" y="1" width="898" height="228" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <!-- header strip -->
+  <path d="M1 14 A13 13 0 0 1 14 1 H886 A13 13 0 0 1 899 14 V34 H1 Z" fill="#161b22"/>
+  <line x1="1" y1="34" x2="899" y2="34" stroke="#30363d" stroke-width="1"/>
+  <text class="hdr" x="24" y="22"><tspan fill="#7ee787">&gt;</tspan><tspan fill="#c9d1d9"> quest log</tspan></text>
+  <text class="hdr" x="876" y="22" text-anchor="end" fill="#8b949e">issue → merge · 7 stages</text>
+
+  <!-- quest path: dashed road between the first and last stage -->
+  <line x1="72" y1="74" x2="828" y2="74" stroke="#30363d" stroke-width="2" stroke-dasharray="5 6"/>
+
+  <!-- stage leaders -->
+  <line x1="72" y1="74" x2="72" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="198" y1="74" x2="198" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="324" y1="74" x2="324" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="450" y1="74" x2="450" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="576" y1="74" x2="576" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="702" y1="74" x2="702" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="828" y1="74" x2="828" y2="90" stroke="#30363d" stroke-width="1"/>
+
+  <!-- stage tiles -->
+  <rect class="tile" x="24" y="90" width="96" height="50" rx="3"/>
+  <rect class="tile" x="150" y="90" width="96" height="50" rx="3"/>
+  <rect class="tile" x="276" y="90" width="96" height="50" rx="3"/>
+  <rect class="tile" x="402" y="90" width="96" height="50" rx="3"/>
+  <rect class="tile" x="528" y="90" width="96" height="50" rx="3"/>
+  <rect class="tile" x="654" y="90" width="96" height="50" rx="3"/>
+  <rect class="tile" x="780" y="90" width="96" height="50" rx="3"/>
+
+  <!-- arrival glow, one per stage -->
+  <rect class="halo" x="24" y="90" width="96" height="50" rx="3" stroke="#7ee787" style="animation-delay:0s"/>
+  <rect class="halo" x="150" y="90" width="96" height="50" rx="3" stroke="#58a6ff" style="animation-delay:-8.75s"/>
+  <rect class="halo" x="276" y="90" width="96" height="50" rx="3" stroke="#58a6ff" style="animation-delay:-7s"/>
+  <rect class="halo" x="402" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-5.25s"/>
+  <rect class="halo" x="528" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-3.5s"/>
+  <rect class="halo" x="654" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-1.75s"/>
+  <rect class="halo" x="780" y="90" width="96" height="50" rx="3" stroke="#7ee787" style="animation-delay:0s"/>
+
+  <!-- stage index -->
+  <text class="idx" x="72" y="108" text-anchor="middle" fill="#7ee787">01</text>
+  <text class="idx" x="198" y="108" text-anchor="middle" fill="#58a6ff">02</text>
+  <text class="idx" x="324" y="108" text-anchor="middle" fill="#58a6ff">03</text>
+  <text class="idx" x="450" y="108" text-anchor="middle" fill="#ffa657">04</text>
+  <text class="idx" x="576" y="108" text-anchor="middle" fill="#ffa657">05</text>
+  <text class="idx" x="702" y="108" text-anchor="middle" fill="#ffa657">06</text>
+  <text class="idx" x="828" y="108" text-anchor="middle" fill="#7ee787">07</text>
+
+  <!-- stage name -->
+  <text class="name" x="72" y="127" text-anchor="middle">ISSUE</text>
+  <text class="name" x="198" y="127" text-anchor="middle">CONTRACT</text>
+  <text class="name" x="324" y="127" text-anchor="middle">SPLIT</text>
+  <text class="name" x="450" y="127" text-anchor="middle">PR</text>
+  <text class="name" x="576" y="127" text-anchor="middle">REVIEW</text>
+  <text class="name" x="702" y="127" text-anchor="middle">TEST</text>
+  <text class="name" x="828" y="127" text-anchor="middle">MERGE</text>
+
+  <!-- short chinese cue under each stage -->
+  <text class="note" x="72" y="160" text-anchor="middle">写清验收</text>
+  <text class="note" x="198" y="160" text-anchor="middle">对齐接口</text>
+  <text class="note" x="324" y="160" text-anchor="middle">拆成小任务</text>
+  <text class="note" x="450" y="160" text-anchor="middle">一次一件事</text>
+  <text class="note" x="576" y="160" text-anchor="middle">分级评审</text>
+  <text class="note" x="702" y="160" text-anchor="middle">跑测试核对</text>
+  <text class="note" x="828" y="160" text-anchor="middle">验收后合并</text>
+
+  <!-- player sprite, starts on stage 01 -->
+  <g class="player">
+    <rect class="pbody" x="67" y="69" width="10" height="10" rx="1"/>
+  </g>
+
+  <!-- footer -->
+  <line x1="24" y1="182" x2="876" y2="182" stroke="#30363d" stroke-width="1" stroke-opacity=".7"/>
+  <text class="cap" x="450" y="205" text-anchor="middle">each stage feeds the next · 每一步的产出是下一步的输入</text>
+</svg>
