@@ -14,7 +14,7 @@
       .key     { fill: #79c0ff; }
       .str     { fill: #a5d6ff; }
       .punc    { fill: #c9d1d9; }
-      .dim     { fill: #6e7681; }
+      .dim     { fill: #7d8590; }
       .accent  { fill: #ffa657; }
 
       /* Each output line fades in gently. Base state is fully visible, and the
@@ -71,7 +71,7 @@
 
   <text class="ln" x="26" y="160" style="animation-delay:.4s"><tspan class="punc">&#160;&#160;"</tspan><tspan class="key">role</tspan><tspan class="punc">":&#160;&#160;&#160;&#160;"</tspan><tspan class="str">Project&#160;Lead&#160;&amp;&#160;Architect&#160;—&#160;VeriLens</tspan><tspan class="punc">",</tspan></text>
 
-  <text class="ln" x="26" y="184" style="animation-delay:.5s"><tspan class="punc">&#160;&#160;"</tspan><tspan class="key">focus</tspan><tspan class="punc">":&#160;&#160;&#160;"</tspan><tspan class="str">backend&#160;systems,&#160;applied&#160;ML</tspan><tspan class="punc">",</tspan></text>
+  <text class="ln" x="26" y="184" style="animation-delay:.5s"><tspan class="punc">&#160;&#160;"</tspan><tspan class="key">focus</tspan><tspan class="punc">":&#160;&#160;&#160;"</tspan><tspan class="str">image&#160;evidence&#160;screening,&#160;multi-agent&#160;systems</tspan><tspan class="punc">",</tspan></text>
 
   <text class="ln" x="26" y="208" style="animation-delay:.6s"><tspan class="punc">&#160;&#160;"</tspan><tspan class="key">stack</tspan><tspan class="punc">":&#160;&#160;&#160;[</tspan><tspan class="str">"Python"</tspan><tspan class="punc">,&#160;</tspan><tspan class="str">"FastAPI"</tspan><tspan class="punc">,&#160;</tspan><tspan class="str">"Vue&#160;3"</tspan><tspan class="punc">,&#160;</tspan><tspan class="str">"PostgreSQL"</tspan><tspan class="punc">],</tspan></text>
 

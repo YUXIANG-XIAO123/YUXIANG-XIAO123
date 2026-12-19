@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/terminal.svg" alt="terminal" width="880"></p>
+<p align="center"><img src="assets/terminal.svg" alt="xyx123 terminal-style introduction card" width="880"></p>
 
 ## $ cat about
 
