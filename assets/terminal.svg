@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="Terminal session for xyx123">
+  <title>xyx123 — terminal</title>
+  <defs>
+    <style type="text/css"><![CDATA[
+      text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+        fill: #c9d1d9;
+      }
+      .chrome  { font-size: 12px; fill: #8b949e; }
+      .prompt  { fill: #7ee787; }
+      .cmd     { fill: #c9d1d9; }
+      .out     { fill: #8b949e; }
+      .key     { fill: #79c0ff; }
+      .str     { fill: #a5d6ff; }
+      .punc    { fill: #c9d1d9; }
+      .dim     { fill: #6e7681; }
+      .accent  { fill: #ffa657; }
+
+      /* Each output line fades in gently. Base state is fully visible, and the
+         animation only lifts opacity from .55 to 1, so the panel stays readable
+         even if animation is delayed or disabled. */
+      .ln {
+        opacity: 1;
+        animation: line-fade .45s ease-out both;
+      }
+      @keyframes line-fade {
+        from { opacity: .55; }
+        to   { opacity: 1; }
+      }
+
+      .cursor {
+        fill: #7ee787;
+        animation: cursor-blink 1.05s steps(1, end) infinite;
+      }
+      @keyframes cursor-blink {
+        0%, 49%   { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .ln     { animation: none; opacity: 1; }
+        .cursor { animation: none; opacity: 1; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- window body -->
+  <rect x="1" y="1" width="898" height="358" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <!-- title bar -->
+  <path d="M1 14 A13 13 0 0 1 14 1 H886 A13 13 0 0 1 899 14 V38 H1 Z" fill="#161b22"/>
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#30363d" stroke-width="1"/>
+
+  <!-- mac window controls -->
+  <circle cx="26" cy="20" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="20" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="20" r="6" fill="#28c840"/>
+
+  <!-- window title -->
+  <text class="chrome" x="450" y="24" text-anchor="middle">xyx123@github: ~ — zsh</text>
+
+  <!-- session -->
+  <text class="ln" x="26" y="64" style="animation-delay:0s"><tspan class="prompt">xyx123@github</tspan><tspan class="dim">:</tspan><tspan class="key">~</tspan><tspan class="dim">$&#160;</tspan><tspan class="cmd">whoami</tspan></text>
+
+  <text class="ln" x="26" y="88" style="animation-delay:.1s"><tspan class="str">xyx123</tspan><tspan class="out">&#160;&#160;·&#160;&#160;Python&#160;/&#160;FastAPI&#160;/&#160;Vue&#160;3</tspan></text>
+
+  <text class="ln" x="26" y="112" style="animation-delay:.2s"><tspan class="prompt">xyx123@github</tspan><tspan class="dim">:</tspan><tspan class="key">~</tspan><tspan class="dim">$&#160;</tspan><tspan class="cmd">cat&#160;profile.json</tspan></text>
+
+  <text class="ln" x="26" y="136" style="animation-delay:.3s"><tspan class="punc">{</tspan></text>
+
+  <text class="ln" x="26" y="160" style="animation-delay:.4s"><tspan class="punc">&#160;&#160;"</tspan><tspan class="key">role</tspan><tspan class="punc">":&#160;&#160;&#160;&#160;"</tspan><tspan class="str">Project&#160;Lead&#160;&amp;&#160;Architect&#160;—&#160;VeriLens</tspan><tspan class="punc">",</tspan></text>
+
+  <text class="ln" x="26" y="184" style="animation-delay:.5s"><tspan class="punc">&#160;&#160;"</tspan><tspan class="key">focus</tspan><tspan class="punc">":&#160;&#160;&#160;"</tspan><tspan class="str">backend&#160;systems,&#160;applied&#160;ML</tspan><tspan class="punc">",</tspan></text>
+
+  <text class="ln" x="26" y="208" style="animation-delay:.6s"><tspan class="punc">&#160;&#160;"</tspan><tspan class="key">stack</tspan><tspan class="punc">":&#160;&#160;&#160;[</tspan><tspan class="str">"Python"</tspan><tspan class="punc">,&#160;</tspan><tspan class="str">"FastAPI"</tspan><tspan class="punc">,&#160;</tspan><tspan class="str">"Vue&#160;3"</tspan><tspan class="punc">,&#160;</tspan><tspan class="str">"PostgreSQL"</tspan><tspan class="punc">],</tspan></text>
+
+  <text class="ln" x="26" y="232" style="animation-delay:.7s"><tspan class="punc">&#160;&#160;"</tspan><tspan class="key">status</tspan><tspan class="punc">":&#160;&#160;"</tspan><tspan class="str">open&#160;to&#160;collaboration</tspan><tspan class="punc">"</tspan></text>
+
+  <text class="ln" x="26" y="256" style="animation-delay:.8s"><tspan class="punc">}</tspan></text>
+
+  <text class="ln" x="26" y="280" style="animation-delay:.9s"><tspan class="prompt">xyx123@github</tspan><tspan class="dim">:</tspan><tspan class="key">~</tspan><tspan class="dim">$&#160;</tspan><tspan class="cmd">ls&#160;~/focus</tspan></text>
+
+  <text class="ln" x="26" y="304" style="animation-delay:1s"><tspan class="accent">evidence-screening/</tspan><tspan class="out">&#160;&#160;&#160;</tspan><tspan class="accent">multi-agent/</tspan><tspan class="out">&#160;&#160;&#160;</tspan><tspan class="accent">cost-splitting/</tspan></text>
+
+  <text class="ln" x="26" y="328" style="animation-delay:1.1s"><tspan class="prompt">xyx123@github</tspan><tspan class="dim">:</tspan><tspan class="key">~</tspan><tspan class="dim">$</tspan></text>
+  <rect class="cursor" x="160" y="316" width="8" height="15" rx="1"/>
+</svg>
