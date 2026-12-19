@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Gaster — about (中文 / English)">
+  <title>Gaster — about: pixel dialogue card, 中文 / English</title>
+  <defs>
+    <style type="text/css"><![CDATA[
+      text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Noto Sans Mono CJK SC", "Noto Sans CJK SC", "Microsoft YaHei", monospace;
+        fill: #c9d1d9;
+      }
+      .hdr  { font-size: 12.5px; letter-spacing: .3px; }
+      .lang { font-size: 11.5px; letter-spacing: 1px; fill: #7ee787; }
+      .name { font-size: 15px; font-weight: 700; letter-spacing: .4px; fill: #e6edf3; }
+      .role { font-size: 9.5px; letter-spacing: 1.8px; fill: #7ee787; }
+      .zh   { font-size: 13.5px; }
+      .en   { font-size: 13px; }
+
+      /* 12s loop: 中文 holds ~5.2s (0-43%), fades out by 47%; EN fades in
+         47-51%, holds ~5.0s (51-93%), fades out by 97%; 中文 fades back in
+         97-100%. The two fades never cross, so only one language is legible
+         at any moment. */
+      .zh, .lang-zh { opacity: 1; animation: zhCycle 12s linear infinite; }
+      .en, .lang-en { opacity: 0; animation: enCycle 12s linear infinite; }
+      @keyframes zhCycle {
+        0%, 43%   { opacity: 1; }
+        47%, 97%  { opacity: 0; }
+        100%      { opacity: 1; }
+      }
+      @keyframes enCycle {
+        0%, 47%   { opacity: 0; }
+        51%, 93%  { opacity: 1; }
+        97%, 100% { opacity: 0; }
+      }
+
+      .caret { fill: #7ee787; animation: caretBlink 1.1s step-end infinite; }
+      @keyframes caretBlink {
+        0%, 49%   { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .pip { fill: #7ee787; animation: pipGlow 3.2s ease-in-out infinite alternate; }
+      @keyframes pipGlow {
+        from { opacity: .45; }
+        to   { opacity: 1; }
+      }
+
+      /* reduced motion: static Chinese panel, EN stays hidden, caret solid */
+      @media (prefers-reduced-motion: reduce) {
+        .zh, .lang-zh { animation: none; opacity: 1; }
+        .en, .lang-en { animation: none; opacity: 0; }
+        .caret { animation: none; opacity: 1; }
+        .pip   { animation: none; opacity: 1; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- card body -->
+  <rect x="1" y="1" width="898" height="298" rx="13" fill="#0d1117"/>
+
+  <!-- title strip -->
+  <path d="M1 14A13 13 0 0 1 14 1H886A13 13 0 0 1 899 14V36H1Z" fill="#161b22"/>
+  <path d="M1 36H899" stroke="#30363d" stroke-width="1"/>
+
+  <!-- inset body panel: second line of the pixel double frame -->
+  <rect x="8" y="43" width="884" height="248" rx="4" fill="#0e131a" stroke="#21262d" stroke-width="1.5"/>
+  <g fill="#30363d">
+    <path d="M14 49h12v2h-12zM14 49h2v12h-2z"/>
+    <path d="M874 49h12v2h-12zM884 49h2v12h-2z"/>
+    <path d="M14 283h12v2h-12zM14 273h2v12h-2z"/>
+    <path d="M874 283h12v2h-12zM884 273h2v12h-2z"/>
+  </g>
+  <g fill="#7ee787">
+    <path d="M16 51h3v3h-3zM881 51h3v3h-3zM16 278h3v3h-3zM881 278h3v3h-3z"/>
+  </g>
+
+  <!-- title: pixel prompt chevron + about.md + caret -->
+  <path fill="#7ee787" d="M14 13h3v2h-3zM17 15h3v2h-3zM14 17h3v2h-3z"/>
+  <text class="hdr" x="26" y="23"><tspan fill="#7ee787">&gt;</tspan> about.md</text>
+  <rect class="caret" x="105" y="12" width="7" height="12"/>
+
+  <!-- language tag, switches 中文 <-> EN with the dialogue text -->
+  <rect x="770" y="8" width="112" height="20" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <circle class="pip" cx="784" cy="18" r="3"/>
+  <text class="lang lang-zh" x="836" y="22.5" text-anchor="middle">中文</text>
+  <text class="lang lang-en" x="836" y="22.5" text-anchor="middle">EN</text>
+
+  <!-- portrait frame -->
+  <rect x="38" y="54" width="112" height="112" rx="4" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="43" y="59" width="102" height="102" fill="#0d1117"/>
+  <g fill="#7ee787">
+    <path d="M38 54h7v2h-7zM38 54h2v7h-2z"/>
+    <path d="M143 54h7v2h-7zM148 54h2v7h-2z"/>
+    <path d="M38 162h7v2h-7zM38 157h2v7h-2z"/>
+    <path d="M143 162h7v2h-7zM148 157h2v7h-2z"/>
+  </g>
+  <!-- stars inside the portrait panel -->
+  <path fill="#21262d" d="M52 68h3v3h-3zM129 73h3v3h-3zM51 122h3v3h-3zM131 129h2v2h-2zM62 146h2v2h-2zM123 144h3v3h-3z"/>
+  <path fill="#484f58" d="M54 69h1v1h-1zM130 133h1v1h-1zM135 63h1v1h-1zM49 98h1v1h-1z"/>
+  <!-- floor shadow -->
+  <path fill="#0a0e14" d="M64 156h60v3h-60z"/>
+
+  <!-- pixel knight bust (same hero as quest board) -->
+  <g transform="translate(94,112) scale(4)">
+    <!-- sword on the back -->
+    <path fill="#8b949e" d="M9-11h2v11h-2z"/>
+    <path fill="#e6edf3" d="M9-11h1v11h-1z"/>
+    <path fill="#e3b341" d="M7-2h6v1h-6z"/>
+    <path fill="#bb8009" d="M9-1h2v2h-2z"/>
+    <path fill="#e3b341" d="M8 1h4v1h-4z"/>
+    <!-- gold helmet -->
+    <path fill="#e3b341" d="M-5-13h10v2h-10zM-7-11h14v2h-14zM-9-9h18v2h-18z"/>
+    <path fill="#f0c75e" d="M-4-13h3v1h-3zM-7-11h2v1h-2zM-8-9h3v1h-3z"/>
+    <path fill="#bb8009" d="M-9-7h18v1h-18z"/>
+    <!-- face -->
+    <path fill="#e6edf3" d="M-5-6h10v6h-10z"/>
+    <path fill="#c9d1d9" d="M-5-6h10v1h-10zM3-6h2v6h-2z"/>
+    <path fill="#0d1117" d="M-3-4h2v2h-2zM1-4h2v2h-2z"/>
+    <path fill="#ffffff" d="M-3-4h1v1h-1zM1-4h1v1h-1z"/>
+    <path fill="#8b949e" d="M-1-1h2v1h-2z"/>
+    <path fill="#c9d1d9" d="M-2 0h4v1h-4z"/>
+    <!-- green tunic -->
+    <path fill="#7ee787" d="M-4 1h8v1h-8z"/>
+    <path fill="#7ee787" d="M-11 2h22v2h-22zM-12 3h1v2h-1zM11 3h1v2h-1z"/>
+    <path fill="#7ee787" d="M-12 4h24v4h-24z"/>
+    <path fill="#3fb950" d="M5 2h6v6h-6z"/>
+    <path fill="#2ea043" d="M-12 8h24v2h-24z"/>
+    <path fill="#238636" d="M-11 10h22v1h-22z"/>
+    <path fill="#e3b341" d="M-2 4h4v2h-4z"/>
+    <path fill="#7ee787" d="M-1 4h2v1h-2z"/>
+  </g>
+
+  <!-- name plate -->
+  <text class="name" x="94" y="188" text-anchor="middle">Gaster</text>
+  <text class="role" x="94" y="203" text-anchor="middle">ARCHITECT</text>
+  <path fill="#30363d" d="M56 212h30v2h-30zM102 212h30v2h-30z"/>
+  <path fill="#7ee787" d="M88 212h12v2h-12z"/>
+
+  <!-- dotted divider between portrait and dialogue -->
+  <path d="M204 56V282" fill="none" stroke="#21262d" stroke-width="2" stroke-dasharray="3 7"/>
+
+  <!-- dialogue: 中文 (default state, holds first) -->
+  <g class="zh">
+    <text x="226" y="80">我是 Gaster，主要写后端，同时也写前端。服务主要用 Python、FastAPI，</text>
+    <text x="226" y="110">界面用 Vue 3，并把模型能力接进业务流程里。现在主要关注两个方向：</text>
+    <text x="226" y="140">图像证据筛查、多智能体系统。写代码时会以自己设计的流程将整体拆成小块，</text>
+    <text x="226" y="170">让每块都能单独验证，无论审计还是修改都规范化。</text>
+    <text x="226" y="200">具体一点：Python 写服务端和脚本，FastAPI 出接口；Vue 3 做界面，</text>
+    <text x="226" y="230">PostgreSQL 存数据，PyTorch 做模型训练和推理；Docker 打包运行环境，</text>
+    <text x="226" y="260">Linux 上部署和看日志，改动都走 Git 提交；我的工作流程在下一节。</text>
+  </g>
+
+  <!-- dialogue: English (alternates in) -->
+  <g class="en">
+    <text x="226" y="80">I'm Gaster. I mainly work on the backend, and I also write frontends.</text>
+    <text x="226" y="104">Services are mainly built with Python and FastAPI, interfaces with Vue 3,</text>
+    <text x="226" y="128">and I wire model capabilities into business workflows. Right now I focus</text>
+    <text x="226" y="152">on two areas: image evidence screening and multi-agent systems. In code I</text>
+    <text x="226" y="176">split the whole into small pieces through a process I design myself, so each</text>
+    <text x="226" y="200">piece can be verified on its own — auditing and modifying stay consistent.</text>
+    <text x="226" y="224">Concretely: Python and FastAPI for services, Vue 3 for interfaces, PostgreSQL for</text>
+    <text x="226" y="248">storage, PyTorch for training and inference, Docker for packaging, Linux for</text>
+    <text x="226" y="272">deployment, Git for every change. How I work with my team is the next section.</text>
+  </g>
+
+  <!-- card outline -->
+  <rect x="1" y="1" width="898" height="298" rx="13" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

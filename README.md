@@ -13,6 +13,11 @@
 
 ## $ cat about
 
+<p align="center"><img src="assets/about-card.svg" alt="Gaster — pixel dialogue card, about in 中文 and English, auto-switching" width="880"></p>
+
+<details>
+<summary><code>$ cat about.txt</code> · 中文 / English 全文</summary>
+
 ```
 # 中文
 我是 Gaster，主要写后端，同时也写前端。服务主要用 Python、FastAPI，
@@ -34,6 +39,8 @@ Concretely: Python and FastAPI for services, Vue 3 for interfaces, PostgreSQL fo
 storage, PyTorch for training and inference, Docker for packaging, Linux for
 deployment, Git for every change. How I work with my team is the next section.
 ```
+
+</details>
 
 ## $ cat workflow
 
@@ -103,21 +110,13 @@ python · fastapi · vue · postgresql · pytorch · docker · linux · git
 ## $ cat stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUXIANG-XIAO123&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8" alt="Most used languages across public repositories" height="170">
-  <img src="https://streak-stats.demolab.com?user=YUXIANG-XIAO123&amp;theme=github-dark-blue&amp;hide_border=true&amp;locale=zh_Hans" alt="Contribution streak" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUXIANG-XIAO123&amp;layout=compact&amp;langs_count=8&amp;bg_color=0d1117&amp;title_color=7ee787&amp;text_color=c9d1d9&amp;icon_color=7ee787&amp;border_color=30363d&amp;border_radius=6" alt="Most used languages across public repositories" height="170">
+  <img src="https://streak-stats.demolab.com?user=YUXIANG-XIAO123&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=7EE787&amp;fire=FFA657&amp;currStreakNum=C9D1D9&amp;currStreakLabel=7EE787&amp;sideNums=C9D1D9&amp;sideLabels=8B949E&amp;dates=7D8590&amp;locale=zh_Hans&amp;border_radius=6" alt="Contribution streak" height="170">
 </p>
 
 ## $ cat contact
 
-- GitHub · [YUXIANG-XIAO123](https://github.com/YUXIANG-XIAO123)
-
-```
-# 中文
-想交流技术或聊合作，在 GitHub 上找我。
-
-# English
-Want to talk tech or collaborate? Reach me on GitHub.
-```
+- GitHub · [YUXIANG-XIAO123](https://github.com/YUXIANG-XIAO123) — 交流技术或聊合作 / Want to talk tech or collaborate?
 
 ## $ exit 0
 
