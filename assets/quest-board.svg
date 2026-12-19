@@ -317,19 +317,25 @@
     <path fill="#6e40c9" d="M757 285h1v2h-1zM764 286h1v2h-1z"/>
   </g>
 
-  <!-- walker: tiny pixel adventurer, parked on 01 when motion is reduced -->
+  <!-- walker: tiny pixel Gaster (dark cowl, pale cracked face), parked on 01 when motion is reduced -->
   <g transform="translate(39,192)">
     <g class="player">
       <g class="bob">
-        <path fill="#e3b341" d="M2 0h6v3h-6zM0 3h10v2h-10z"/>
-        <path fill="#bb8009" d="M0 4h10v1h-10z"/>
-        <path fill="#e6edf3" d="M2 5h6v3h-6z"/>
-        <path fill="#30363d" d="M3 6h1v1h-1zM6 6h1v1h-1z"/>
-        <path fill="#7ee787" d="M1 8h8v4h-8z"/>
-        <path fill="#3fb950" d="M2 8h6v1h-6z"/>
-        <path fill="#2ea043" d="M1 10h8v1h-8z"/>
-        <path fill="#8b949e" d="M2 12h2v2h-2zM6 12h2v2h-2z"/>
-        <path fill="#484f58" d="M2 13h2v1h-2zM6 13h2v1h-2z"/>
+        <!-- 10 x 14 px: cowl crown, shoulders, robe; same box and anchor as before -->
+        <path fill="#484f58" d="M3 0h4v1h-4zM2 1h6v1h-6zM1 2h8v1h-8zM1 3h8v1h-8zM1 4h8v1h-8zM1 5h8v1h-8zM0 6h10v1h-10zM0 7h10v1h-10zM0 8h10v1h-10zM1 9h8v1h-8zM1 10h8v1h-8zM1 11h8v1h-8zM1 12h8v1h-8z"/>
+        <!-- right-hand shade + hem shadow -->
+        <path fill="#30363d" d="M8 2h1v1h-1zM8 3h1v1h-1zM8 4h1v1h-1zM8 5h1v1h-1zM9 6h1v1h-1zM9 7h1v1h-1zM9 8h1v1h-1zM8 9h1v1h-1zM8 10h1v1h-1zM8 11h1v1h-1zM1 12h8v1h-8z"/>
+        <!-- rim light on the crown and the lit left edge -->
+        <path fill="#6e7681" d="M3 0h4v1h-4zM2 1h2v1h-2zM1 2h1v1h-1zM1 3h1v1h-1zM1 4h1v1h-1zM1 5h1v1h-1zM0 6h1v1h-1zM0 7h1v1h-1zM0 8h1v1h-1zM1 9h1v1h-1zM1 10h1v1h-1zM1 11h1v1h-1zM1 12h1v1h-1z"/>
+        <!-- pale face with a tapered chin -->
+        <path fill="#e6edf3" d="M2 3h6v1h-6zM2 4h6v1h-6zM2 5h6v1h-6zM3 6h4v1h-4z"/>
+        <path fill="#c9d1d9" d="M7 3h1v1h-1zM7 4h1v1h-1zM7 5h1v1h-1zM6 6h1v1h-1z"/>
+        <!-- hollow sockets; the left one is split by a crack from forehead to chin -->
+        <path fill="#0d1117" d="M3 3h1v1h-1zM3 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1z"/>
+        <!-- purple pin on the cowl seam (same accent family as the about card) -->
+        <path fill="#a371f7" d="M4 8h1v1h-1z"/>
+        <!-- pale boots so the figure still reads against the #30363d slab -->
+        <path fill="#8b949e" d="M2 13h2v1h-2zM6 13h2v1h-2z"/>
       </g>
     </g>
   </g>
