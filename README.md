@@ -37,7 +37,7 @@ deployment, Git for every change. How I work with my team is the next section.
 
 ## $ cat workflow
 
-<p align="center"><img src="assets/quest-board.svg" alt="Quest board of the workflow: 01 issue, 02 contract, 03 split, 04 pr, 05 review, 06 test, 07 merge" width="880"></p>
+<p align="center"><img src="assets/quest-board.svg" alt="Pixel-art quest map of the workflow: 01 issue notice board, 02 contract scroll, 03 split blueprint, 04 branch-merge graph, 05 review magnifier, 06 test flask, 07 merge summit flag" width="880"></p>
 
 <details>
 <summary><code>$ cat workflow --full</code> · 中英全文 / full text</summary>
