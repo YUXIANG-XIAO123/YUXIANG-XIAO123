@@ -41,14 +41,33 @@
         to   { opacity: 1; }
       }
 
+      /* binary code rain behind the portrait: 2 falling columns + 2 pulsing ones */
+      .bin    { font-size: 7.5px; }
+      .rain   { animation: rainFall linear infinite; }
+      .rain-a { animation-duration: 19s; }
+      .rain-b { animation-duration: 27s; }
+      @keyframes rainFall {
+        from { transform: translateY(0px); }
+        to   { transform: translateY(102px); }
+      }
+      .bin-tw { animation: binTwinkle 4.6s ease-in-out infinite alternate; }
+      @keyframes binTwinkle {
+        from { opacity: .45; }
+        to   { opacity: 1; }
+      }
+
       /* reduced motion: static Chinese panel, EN stays hidden, caret solid */
       @media (prefers-reduced-motion: reduce) {
         .zh, .lang-zh { animation: none; opacity: 1; }
         .en, .lang-en { animation: none; opacity: 0; }
         .caret { animation: none; opacity: 1; }
         .pip   { animation: none; opacity: 1; }
+        .rain, .bin-tw { animation: none; }
       }
     ]]></style>
+    <clipPath id="portraitClip">
+      <rect x="43" y="59" width="102" height="102"/>
+    </clipPath>
   </defs>
 
   <!-- card body -->
@@ -90,32 +109,122 @@
     <path d="M38 162h7v2h-7zM38 157h2v7h-2z"/>
     <path d="M143 162h7v2h-7zM148 157h2v7h-2z"/>
   </g>
-  <!-- stars inside the portrait panel (kept clear of the sprite) -->
-  <path fill="#21262d" d="M50 66h3v3h-3zM128 70h3v3h-3zM48 96h2v2h-2zM137 104h2v2h-2zM47 136h2v2h-2z"/>
-  <path fill="#484f58" d="M52 67h1v1h-1zM130 71h1v1h-1zM139 92h1v1h-1zM49 122h1v1h-1zM136 140h1v1h-1z"/>
+  <!-- binary code-rain backdrop: 0/1 columns clipped to the portrait panel -->
+  <g clip-path="url(#portraitClip)">
+    <g class="rain rain-a">
+      <text class="bin">
+        <tspan x="44" y="-45" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="44" y="-36.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="44" y="-28" fill="#3fb950" fill-opacity=".36">1</tspan>
+        <tspan x="44" y="-19.5" fill="#7ee787" fill-opacity=".45">1</tspan><tspan x="44" y="-11" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="44" y="-2.5" fill="#3fb950" fill-opacity=".36">0</tspan>
+        <tspan x="44" y="6" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="44" y="14.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="44" y="23" fill="#3fb950" fill-opacity=".26">1</tspan>
+        <tspan x="44" y="31.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="44" y="40" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="44" y="48.5" fill="#3fb950" fill-opacity=".26">1</tspan>
+        <tspan x="44" y="57" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="44" y="65.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="44" y="74" fill="#3fb950" fill-opacity=".36">1</tspan>
+        <tspan x="44" y="82.5" fill="#7ee787" fill-opacity=".45">1</tspan><tspan x="44" y="91" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="44" y="99.5" fill="#3fb950" fill-opacity=".36">0</tspan>
+        <tspan x="44" y="108" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="44" y="116.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="44" y="125" fill="#3fb950" fill-opacity=".26">1</tspan>
+        <tspan x="44" y="133.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="44" y="142" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="44" y="150.5" fill="#3fb950" fill-opacity=".26">1</tspan>
+        <tspan x="44" y="159" fill="#3fb950" fill-opacity=".26">1</tspan>
+      </text>
+    </g>
+    <g class="bin-tw">
+      <text class="bin">
+        <tspan x="53" y="68" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="53" y="76.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="53" y="85" fill="#3fb950" fill-opacity=".36">0</tspan>
+        <tspan x="53" y="93.5" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="53" y="102" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="53" y="110.5" fill="#7ee787" fill-opacity=".45">1</tspan>
+        <tspan x="53" y="119" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="53" y="127.5" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="53" y="136" fill="#7ee787" fill-opacity=".45">1</tspan>
+        <tspan x="53" y="144.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="53" y="153" fill="#3fb950" fill-opacity=".36">1</tspan>
+      </text>
+    </g>
+    <text class="bin">
+      <tspan x="62" y="68" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="62" y="76.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="62" y="85" fill="#3fb950" fill-opacity=".26">1</tspan>
+      <tspan x="62" y="93.5" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="62" y="102" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="62" y="110.5" fill="#3fb950" fill-opacity=".26">0</tspan>
+      <tspan x="62" y="119" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="62" y="127.5" fill="#7ee787" fill-opacity=".45">1</tspan><tspan x="62" y="136" fill="#3fb950" fill-opacity=".26">1</tspan>
+      <tspan x="62" y="144.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="62" y="153" fill="#3fb950" fill-opacity=".26">0</tspan>
+    </text>
+    <text class="bin">
+      <tspan x="71" y="68" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="71" y="76.5" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="71" y="85" fill="#3fb950" fill-opacity=".26">0</tspan>
+      <tspan x="71" y="93.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="71" y="102" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="71" y="110.5" fill="#3fb950" fill-opacity=".26">0</tspan>
+      <tspan x="71" y="119" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="71" y="127.5" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="71" y="136" fill="#3fb950" fill-opacity=".26">0</tspan>
+      <tspan x="71" y="144.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="71" y="153" fill="#3fb950" fill-opacity=".26">1</tspan>
+    </text>
+    <text class="bin">
+      <tspan x="80" y="68" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="80" y="76.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="80" y="85" fill="#3fb950" fill-opacity=".26">1</tspan>
+      <tspan x="80" y="93.5" fill="#7ee787" fill-opacity=".45">1</tspan><tspan x="80" y="102" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="80" y="110.5" fill="#3fb950" fill-opacity=".26">0</tspan>
+      <tspan x="80" y="119" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="80" y="127.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="80" y="136" fill="#7ee787" fill-opacity=".45">1</tspan>
+      <tspan x="80" y="144.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="80" y="153" fill="#3fb950" fill-opacity=".26">1</tspan>
+    </text>
+    <text class="bin">
+      <tspan x="89" y="68" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="89" y="76.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="89" y="85" fill="#3fb950" fill-opacity=".36">1</tspan>
+      <tspan x="89" y="93.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="89" y="102" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="89" y="110.5" fill="#3fb950" fill-opacity=".36">0</tspan>
+      <tspan x="89" y="119" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="89" y="127.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="89" y="136" fill="#3fb950" fill-opacity=".26">1</tspan>
+      <tspan x="89" y="144.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="89" y="153" fill="#3fb950" fill-opacity=".26">0</tspan>
+    </text>
+    <text class="bin">
+      <tspan x="98" y="68" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="98" y="76.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="98" y="85" fill="#3fb950" fill-opacity=".26">1</tspan>
+      <tspan x="98" y="93.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="98" y="102" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="98" y="110.5" fill="#3fb950" fill-opacity=".36">0</tspan>
+      <tspan x="98" y="119" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="98" y="127.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="98" y="136" fill="#3fb950" fill-opacity=".36">1</tspan>
+      <tspan x="98" y="144.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="98" y="153" fill="#3fb950" fill-opacity=".26">1</tspan>
+    </text>
+    <text class="bin">
+      <tspan x="107" y="68" fill="#7ee787" fill-opacity=".45">1</tspan><tspan x="107" y="76.5" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="107" y="85" fill="#3fb950" fill-opacity=".26">1</tspan>
+      <tspan x="107" y="93.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="107" y="102" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="107" y="110.5" fill="#3fb950" fill-opacity=".36">1</tspan>
+      <tspan x="107" y="119" fill="#7ee787" fill-opacity=".45">1</tspan><tspan x="107" y="127.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="107" y="136" fill="#3fb950" fill-opacity=".36">0</tspan>
+      <tspan x="107" y="144.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="107" y="153" fill="#3fb950" fill-opacity=".26">1</tspan>
+    </text>
+    <text class="bin">
+      <tspan x="116" y="68" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="116" y="76.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="116" y="85" fill="#3fb950" fill-opacity=".26">1</tspan>
+      <tspan x="116" y="93.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="116" y="102" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="116" y="110.5" fill="#3fb950" fill-opacity=".36">0</tspan>
+      <tspan x="116" y="119" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="116" y="127.5" fill="#7ee787" fill-opacity=".45">1</tspan><tspan x="116" y="136" fill="#3fb950" fill-opacity=".36">0</tspan>
+      <tspan x="116" y="144.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="116" y="153" fill="#3fb950" fill-opacity=".36">0</tspan>
+    </text>
+    <g class="bin-tw">
+      <text class="bin">
+        <tspan x="125" y="68" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="125" y="76.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="125" y="85" fill="#3fb950" fill-opacity=".36">1</tspan>
+        <tspan x="125" y="93.5" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="125" y="102" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="125" y="110.5" fill="#3fb950" fill-opacity=".26">1</tspan>
+        <tspan x="125" y="119" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="125" y="127.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="125" y="136" fill="#3fb950" fill-opacity=".26">1</tspan>
+        <tspan x="125" y="144.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="125" y="153" fill="#7ee787" fill-opacity=".45">0</tspan>
+      </text>
+    </g>
+    <g class="rain rain-b">
+      <text class="bin">
+        <tspan x="134" y="-45" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="134" y="-36.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="134" y="-28" fill="#3fb950" fill-opacity=".36">0</tspan>
+        <tspan x="134" y="-19.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="134" y="-11" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="134" y="-2.5" fill="#3fb950" fill-opacity=".26">1</tspan>
+        <tspan x="134" y="6" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="134" y="14.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="134" y="23" fill="#3fb950" fill-opacity=".36">0</tspan>
+        <tspan x="134" y="31.5" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="134" y="40" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="134" y="48.5" fill="#3fb950" fill-opacity=".26">0</tspan>
+        <tspan x="134" y="57" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="134" y="65.5" fill="#3fb950" fill-opacity=".26">0</tspan><tspan x="134" y="74" fill="#3fb950" fill-opacity=".36">0</tspan>
+        <tspan x="134" y="82.5" fill="#3fb950" fill-opacity=".36">1</tspan><tspan x="134" y="91" fill="#3fb950" fill-opacity=".36">0</tspan><tspan x="134" y="99.5" fill="#3fb950" fill-opacity=".26">1</tspan>
+        <tspan x="134" y="108" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="134" y="116.5" fill="#3fb950" fill-opacity=".26">1</tspan><tspan x="134" y="125" fill="#3fb950" fill-opacity=".36">0</tspan>
+        <tspan x="134" y="133.5" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="134" y="142" fill="#7ee787" fill-opacity=".45">0</tspan><tspan x="134" y="150.5" fill="#3fb950" fill-opacity=".26">0</tspan>
+        <tspan x="134" y="159" fill="#7ee787" fill-opacity=".45">0</tspan>
+      </text>
+    </g>
+  </g>
   <!-- floor shadow -->
-  <path fill="#0a0e14" d="M56 156h76v3h-76z"/>
+  <path fill="#0a0e14" d="M62 156h64v3h-64z"/>
 
-  <!-- pixel W.D. Gaster (Mystery Man sprite): tall white head split by black cracks,
-       hollow sockets and a wide black smile, black robe with a white stole,
-       two white hands — one solid fist, one ring with a dark hole. Monochrome. -->
+  <!-- pixel W.D. Gaster (Mystery Man sprite): a big ragged white egg head, a huge
+       hollow right socket, a left eye region split by a jagged black crack that runs
+       from the crown down to the corner of a wide upturned black smile; black cloak
+       with a white placket and two white hands — one solid, one a ring with a black
+       hole. Strictly black / white / grey. -->
   <g transform="translate(94,112) scale(4)">
-    <!-- robe: narrow shoulders widening into a broad hem -->
-    <path fill="#21262d" d="M-5 -1h1v1h-1zM4 -1h1v1h-1zM-2 0h4v2h-4zM-6 1h1v6h-1zM5 1h1v5h-1zM-8 2h1v4h-1zM-5 2h1v5h-1zM-1 2h2v1h-2zM4 2h1v4h-1zM7 2h1v4h-1zM-4 3h1v5h-1zM3 3h1v4h-1zM-3 4h1v7h-1zM2 4h1v7h-1zM-9 5h1v6h-1zM-2 5h1v6h-1zM1 5h1v6h-1zM8 5h1v6h-1zM-7 6h1v1h-1zM-1 7h2v4h-2zM-4 10h1v1h-1zM3 10h1v1h-1z"/>
-    <!-- deep folds, plus the dark hole punched through the ring hand -->
-    <path fill="#161b22" d="M-7 1h1v5h-1zM6 1h1v5h-1zM-8 6h1v2h-1zM7 6h1v1h-1zM4 7h3v3h-3zM-8 10h1v1h-1zM7 10h1v1h-1z"/>
-    <!-- rim light (left), sparkle (shoulder), shadow side (right) -->
-    <path fill="#484f58" d="M-8 1h1v1h-1zM-9 2h1v3h-1zM-10 5h1v6h-1z"/>
-    <path fill="#6e7681" d="M-6 -1h1v1h-1zM-7 0h1v1h-1z"/>
-    <path fill="#30363d" d="M5 -1h1v1h-1zM6 0h1v1h-1zM7 1h1v1h-1zM8 2h1v3h-1zM9 5h1v6h-1z"/>
-    <!-- head: bone-white oval, lit from the left -->
-    <path fill="#e6edf3" d="M0 -13h2v5h-2zM-1 -12h1v8h-1zM-2 -11h1v7h-1zM-4 -10h1v1h-1zM2 -10h1v1h-1zM-3 -9h1v1h-1zM0 -8h1v4h-1zM-3 -6h1v2h-1zM1 -6h3v1h-3zM1 -5h2v1h-2zM-4 -4h1v2h-1zM3 -4h1v2h-1zM-3 -3h2v1h-2zM1 -3h2v1h-2zM-1 -1h3v1h-3zM-4 0h2v2h-2zM2 0h2v2h-2zM-3 2h2v1h-2zM1 2h2v2h-2zM-2 3h2v2h-2zM0 4h1v1h-1zM5 6h2v1h-2zM-6 7h2v3h-2zM-8 9h2v1h-2zM-7 10h2v1h-2zM4 10h2v1h-2z"/>
-    <path fill="#c9d1d9" d="M2 -12h1v1h-1zM3 -11h1v1h-1zM4 -10h1v7h-1zM-3 -2h6v1h-6zM2 -1h2v1h-2zM4 0h2v1h-2zM4 1h1v1h-1zM3 2h1v1h-1zM0 3h1v1h-1zM1 4h1v1h-1zM0 5h1v2h-1zM7 7h1v3h-1zM-4 8h1v2h-1zM-5 10h1v1h-1zM6 10h1v1h-1z"/>
-    <path fill="#ffffff" d="M-2 -13h1v1h-1zM-3 -12h1v1h-1zM-4 -11h1v1h-1zM-5 -10h1v7h-1zM-4 -1h3v1h-3zM-6 0h2v1h-2zM-5 1h1v1h-1zM-4 2h1v1h-1zM-3 3h1v1h-1zM-1 5h1v2h-1zM4 6h1v1h-1zM-7 7h1v2h-1zM3 7h1v3h-1zM-8 8h1v1h-1z"/>
-    <!-- cracks: crown -> left socket, and a fork into the big right socket -->
-    <path fill="#0d1117" d="M-1 -13h1v1h-1zM-2 -12h1v1h-1zM-3 -11h1v2h-1zM2 -11h1v1h-1zM3 -10h1v1h-1zM-4 -9h1v1h-1zM-4 -6h1v1h-1z"/>
-    <!-- hollow sockets (left one split by the crack) and the curved black smile -->
-    <path fill="#010409" d="M2 -9h2v3h-2zM-4 -8h2v2h-2zM1 -8h1v2h-1zM-4 -5h1v1h-1zM3 -5h1v1h-1zM-3 -4h6v1h-6zM-1 -3h2v1h-2z"/>
+    <!-- robe: narrow at the neck, flaring into a rounded hem -->
+    <path fill="#21262d" d="M-6 -1h1v5h-1zM5 -1h1v4h-1zM-7 0h1v4h-1zM-5 0h1v4h-1zM4 0h1v3h-1zM6 0h1v3h-1zM-8 1h1v4h-1zM-4 1h2v1h-2zM2 1h2v1h-2zM7 1h1v2h-1zM-3 2h1v8h-1zM2 2h1v8h-1zM-2 3h1v7h-1zM1 3h1v7h-1zM-8 8h1v1h-1zM-1 8h2v2h-2zM-7 9h4v1h-4zM3 9h4v1h-4z"/>
+    <!-- robe folds -->
+    <path fill="#161b22" d="M-4 2h1v3h-1zM3 2h1v2h-1zM-4 8h1v1h-1zM3 8h1v1h-1z"/>
+    <!-- rim light along the left shoulder and flank -->
+    <path fill="#484f58" d="M-8 0h1v1h-1zM-9 1h1v8h-1zM-8 9h1v1h-1zM-6 10h1v1h-1z"/>
+    <!-- sparkle on the left shoulder -->
+    <path fill="#6e7681" d="M-7 -1h1v1h-1z"/>
+    <!-- shadow side, hem line and the dark hole of the ring hand -->
+    <path fill="#30363d" d="M6 -1h1v1h-1zM7 0h1v1h-1zM8 1h1v3h-1zM8 8h1v1h-1zM7 9h1v1h-1zM-5 10h11v1h-11z"/>
+    <!-- white: egg head, placket, solid left hand, ring hand -->
+    <path fill="#e6edf3" d="M0 -13h4v3h-4zM-4 -12h2v1h-2zM4 -12h1v2h-1zM-5 -11h2v2h-2zM-1 -11h1v8h-1zM5 -11h1v2h-1zM-6 -10h1v2h-1zM0 -10h2v1h-2zM-2 -9h1v6h-1zM0 -9h1v1h-1zM-7 -8h1v1h-1zM-3 -7h1v4h-1zM6 -7h1v1h-1zM0 -6h1v3h-1zM5 -6h1v2h-1zM-6 -5h1v1h-1zM1 -5h4v1h-4zM-4 -4h1v1h-1zM1 -4h3v1h-3zM-7 -3h2v1h-2zM-6 -2h2v1h-2zM4 -2h1v1h-1zM-5 -1h3v1h-3zM2 -1h2v1h-2zM-1 1h2v2h-2zM0 3h1v1h-1zM5 3h3v1h-3zM-6 4h2v4h-2zM4 4h3v1h-3zM0 5h1v1h-1zM4 5h1v4h-1zM7 5h1v2h-1zM-7 6h1v3h-1zM-8 7h1v1h-1zM3 7h1v1h-1zM5 7h2v1h-2zM8 7h1v1h-1zM5 8h1v1h-1z"/>
+    <!-- shade: right edge of the head, placket and hands -->
+    <path fill="#c9d1d9" d="M6 -10h1v3h-1zM7 -7h1v1h-1zM6 -6h1v3h-1zM5 -3h1v2h-1zM4 -1h1v1h-1zM-4 0h8v1h-8zM1 1h1v2h-1zM0 4h1v1h-1zM7 4h2v1h-2zM-4 5h1v3h-1zM8 5h1v2h-1zM0 6h1v2h-1zM7 7h1v2h-1zM-6 8h2v1h-2zM6 8h1v1h-1z"/>
+    <!-- highlight: lit upper-left arc of the head and hands -->
+    <path fill="#ffffff" d="M-4 -13h2v1h-2zM-5 -12h1v1h-1zM-6 -11h1v1h-1zM-7 -10h1v2h-1zM-8 -8h1v1h-1zM-7 -7h1v4h-1zM-2 1h1v2h-1zM-1 3h1v5h-1zM4 3h1v1h-1zM-7 4h1v2h-1zM3 4h1v3h-1zM-8 5h1v2h-1z"/>
+    <!-- jagged crack: crown -> left eye region -> mouth corner -->
+    <path fill="#0d1117" d="M-2 -13h2v2h-2zM-3 -11h2v2h-2zM-4 -9h2v2h-2zM-5 -7h2v3h-2z"/>
+    <!-- huge right socket, split left socket, wide upturned smile, ring hole -->
+    <path fill="#010409" d="M2 -10h3v5h-3zM-5 -9h1v2h-1zM1 -9h1v4h-1zM5 -9h1v3h-1zM-6 -8h1v3h-1zM0 -8h1v2h-1zM-6 -4h2v1h-2zM4 -4h2v1h-2zM-5 -3h10v1h-10zM-4 -2h8v1h-8zM-2 -1h4v1h-4zM5 5h2v2h-2z"/>
   </g>
 
   <!-- name plate -->

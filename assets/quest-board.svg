@@ -317,26 +317,19 @@
     <path fill="#6e40c9" d="M757 285h1v2h-1zM764 286h1v2h-1z"/>
   </g>
 
-  <!-- walker: tiny monochrome W.D. Gaster (white cracked head, black robe, white hands),
-       parked on 01 when motion is reduced -->
+  <!-- walker: tiny pixel adventurer, parked on 01 when motion is reduced -->
   <g transform="translate(39,192)">
     <g class="player">
       <g class="bob">
-        <!-- 10 x 14 px: robe silhouette, same box and anchor as before -->
-        <path fill="#21262d" d="M2 6h6v1h-6zM1 7h2v3h-2zM7 7h2v3h-2zM3 8h1v3h-1zM6 8h1v2h-1zM4 9h2v2h-2zM1 10h1v1h-1zM8 10h1v1h-1zM4 11h1v2h-1zM1 12h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM8 12h1v1h-1z"/>
-        <!-- dark hole through the ring hand -->
-        <path fill="#161b22" d="M6 11h2v1h-2z"/>
-        <!-- left rim, hem line (so the figure lands on the #30363d slab), shoulder sparkle -->
-        <path fill="#484f58" d="M0 8h1v6h-1zM1 13h8v1h-8z"/>
-        <path fill="#6e7681" d="M1 6h1v1h-1zM0 7h1v1h-1z"/>
-        <path fill="#30363d" d="M8 6h1v1h-1zM9 7h1v7h-1z"/>
-        <!-- white head, lit left, shaded right -->
-        <path fill="#e6edf3" d="M5 0h1v1h-1zM4 1h1v3h-1zM7 2h1v3h-1zM2 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM2 5h2v1h-2zM6 5h1v1h-1zM5 7h1v1h-1zM7 10h1v1h-1zM1 11h2v1h-2z"/>
-        <path fill="#c9d1d9" d="M6 0h1v1h-1zM7 1h1v1h-1zM8 2h1v3h-1zM7 5h1v1h-1zM6 7h1v1h-1zM5 8h1v1h-1zM3 11h1v1h-1zM8 11h1v1h-1zM2 12h1v1h-1zM6 12h2v1h-2z"/>
-        <path fill="#ffffff" d="M3 0h1v1h-1zM2 1h1v1h-1zM1 2h1v2h-1zM3 7h2v1h-2zM4 8h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM5 11h1v1h-1z"/>
-        <!-- crack from the crown into the left eye + big hollow right eye + curved smile -->
-        <path fill="#0d1117" d="M4 0h1v1h-1zM3 1h1v1h-1z"/>
-        <path fill="#010409" d="M5 1h2v2h-2zM2 2h2v1h-2zM3 4h4v1h-4zM4 5h2v1h-2z"/>
+        <path fill="#e3b341" d="M2 0h6v3h-6zM0 3h10v2h-10z"/>
+        <path fill="#bb8009" d="M0 4h10v1h-10z"/>
+        <path fill="#e6edf3" d="M2 5h6v3h-6z"/>
+        <path fill="#30363d" d="M3 6h1v1h-1zM6 6h1v1h-1z"/>
+        <path fill="#7ee787" d="M1 8h8v4h-8z"/>
+        <path fill="#3fb950" d="M2 8h6v1h-6z"/>
+        <path fill="#2ea043" d="M1 10h8v1h-8z"/>
+        <path fill="#8b949e" d="M2 12h2v2h-2zM6 12h2v2h-2z"/>
+        <path fill="#484f58" d="M2 13h2v1h-2zM6 13h2v1h-2z"/>
       </g>
     </g>
   </g>
