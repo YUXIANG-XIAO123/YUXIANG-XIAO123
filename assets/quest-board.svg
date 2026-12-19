@@ -17,7 +17,10 @@
 
       /* Each stage tile is fully drawn without the animation. The glow layer only
          lifts its stroke opacity from .35 to 1 when the player arrives, so the
-         board stays readable when motion is reduced or the animation is pending. */
+         board stays readable when motion is reduced or the animation is pending.
+         The 10.5s cycle is cut into seven 1.5s slots. A tile glows at the start of
+         its own slot (0%) and is back at the resting .35 by 14%, i.e. before the
+         next slot opens, so exactly one tile is lit at any moment. */
       .halo {
         fill: none;
         stroke-width: 1.4;
@@ -25,20 +28,32 @@
         animation: tile-glow 10.5s linear infinite;
       }
       @keyframes tile-glow {
-        0%   { opacity: .35; }
-        3%   { opacity: 1; }
-        9.5% { opacity: 1; }
-        15%  { opacity: .35; }
+        0%   { opacity: 1; }
+        9%   { opacity: 1; }
+        14%  { opacity: .35; }
         100% { opacity: .35; }
       }
 
-      /* Player sprite jumps one tile every 1.75s: six jumps over the 756px span
-         that separates the first and last tile centre, matching the 10.5s glow
-         cycle. Negative delays put every tile at its own point in that cycle. */
-      .player { animation: quest-walk 10.5s steps(6, end) infinite; }
+      /* Player sprite: seven stops, one per stage, 1.5s each (7 x 1.5s = 10.5s, the
+         same cycle as the glow). Every 126px step is the distance between two
+         neighbouring tile centres, and the last stop (756px) keeps the sprite on
+         stage 07 for a whole slot. All seven stops are written out and the timing
+         function is step-end, so an interval holds the position of its first
+         keyframe and then jumps: exactly seven dwell values, none of them a single
+         frame long. The percentages are 1/7 steps truncated (not rounded up) so
+         each jump lands on its slot boundary rather than a few microseconds after
+         it. A steps(6, ...) count over 0 -> 756px would collapse to six dwell
+         values and only touch 756px at the loop edge, never resting on 07. */
+      .player { animation: quest-walk 10.5s step-end infinite; }
       @keyframes quest-walk {
-        from { transform: translateX(0px); }
-        to   { transform: translateX(756px); }
+        0%         { transform: translateX(0px); }
+        14.285714% { transform: translateX(126px); }
+        28.571428% { transform: translateX(252px); }
+        42.857142% { transform: translateX(378px); }
+        57.142857% { transform: translateX(504px); }
+        71.428571% { transform: translateX(630px); }
+        85.714285% { transform: translateX(756px); }
+        100%       { transform: translateX(756px); }
       }
       .pbody { fill: #7ee787; animation: player-breathe 1.6s linear infinite; }
       @keyframes player-breathe {
@@ -84,14 +99,16 @@
   <rect class="tile" x="654" y="90" width="96" height="50" rx="3"/>
   <rect class="tile" x="780" y="90" width="96" height="50" rx="3"/>
 
-  <!-- arrival glow, one per stage -->
+  <!-- arrival glow, one per stage: negative delays of 0 / -9 / -7.5 / -6 / -4.5 / -3 / -1.5s
+       put stage i's glow on the zero point of its own 1.5s slot (i x 1.5s into the cycle),
+       the moment the sprite lands on it, and wrap continuously with the walk -->
   <rect class="halo" x="24" y="90" width="96" height="50" rx="3" stroke="#7ee787" style="animation-delay:0s"/>
-  <rect class="halo" x="150" y="90" width="96" height="50" rx="3" stroke="#58a6ff" style="animation-delay:-8.75s"/>
-  <rect class="halo" x="276" y="90" width="96" height="50" rx="3" stroke="#58a6ff" style="animation-delay:-7s"/>
-  <rect class="halo" x="402" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-5.25s"/>
-  <rect class="halo" x="528" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-3.5s"/>
-  <rect class="halo" x="654" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-1.75s"/>
-  <rect class="halo" x="780" y="90" width="96" height="50" rx="3" stroke="#7ee787" style="animation-delay:0s"/>
+  <rect class="halo" x="150" y="90" width="96" height="50" rx="3" stroke="#58a6ff" style="animation-delay:-9s"/>
+  <rect class="halo" x="276" y="90" width="96" height="50" rx="3" stroke="#58a6ff" style="animation-delay:-7.5s"/>
+  <rect class="halo" x="402" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-6s"/>
+  <rect class="halo" x="528" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-4.5s"/>
+  <rect class="halo" x="654" y="90" width="96" height="50" rx="3" stroke="#ffa657" style="animation-delay:-3s"/>
+  <rect class="halo" x="780" y="90" width="96" height="50" rx="3" stroke="#7ee787" style="animation-delay:-1.5s"/>
 
   <!-- stage index -->
   <text class="idx" x="72" y="108" text-anchor="middle" fill="#7ee787">01</text>
