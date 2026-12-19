@@ -1,18 +1,23 @@
-<p align="center"><img src="assets/terminal.svg" alt="xyx123 terminal-style introduction card" width="880"></p>
+<p align="center"><img src="assets/terminal.svg" alt="Gaster terminal-style introduction card" width="880"></p>
 
 ## $ cat about
 
 ```
 # 中文
-我是 xyx123，做后端系统与工程化落地：用 Python、FastAPI 搭服务，用 Vue 3 做界面，
-把模型能力与业务流程放进同一条可靠链路。当前关注图像证据筛查与多智能体系统两个方向，
-习惯把复杂流程拆成可验证、可维护的模块。
+我是 Gaster，主要写后端，同时也写前端。
+服务主要用 Python、FastAPI，界面用 Vue 3，并把模型能力接进业务流程里。
+现在主要关注两个方向：图像证据筛查、多智能体系统。
+写代码时会以自己设计的流程将整体拆成小块，让每块都能单独验证，
+无论审计还是修改都规范化。
 
 # English
-I am xyx123. I build backend systems and ship them: services in Python and FastAPI,
-interfaces in Vue 3, models and business logic on one reliable pipeline.
-My current focus is image evidence screening and multi-agent systems,
-and I like breaking complex workflows into verifiable, maintainable modules.
+I'm Gaster. I mainly work on the backend, and I also write frontends.
+Services are mainly built with Python and FastAPI, interfaces with Vue 3,
+and I wire model capabilities into business workflows.
+I'm focused on two areas right now: image evidence screening and
+multi-agent systems. When I write code, I split the whole into small pieces
+through a process I design myself, so each piece can be verified on its own —
+whether auditing or modifying, everything is standardized.
 ```
 
 ## $ ls ./projects
