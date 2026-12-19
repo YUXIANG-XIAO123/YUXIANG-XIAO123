@@ -21,14 +21,14 @@ split the whole into small pieces through a process I design myself, so each
 piece can be verified on its own — auditing and modifying stay consistent.
 Concretely: Python and FastAPI for services, Vue 3 for interfaces, PostgreSQL for
 storage, PyTorch for training and inference, Docker for packaging, Linux for
-deployment, Git for every change. How I work with other people is the next section.
+deployment, Git for every change. How I work with my team is the next section.
 ```
 
 ## $ cat workflow
 
 ```
-# 下面是我和人配合时的默认流程，从上到下依次走，每一步的产出是下一步的输入。
-# This is how I work with other people, top to bottom: each step feeds the next.
+# 下面是我和团队配合时的默认流程，从上到下依次走，每一步的产出是下一步的输入。
+# This is how I work with my team, top to bottom: each step feeds the next.
 
 01 issue
    提出人写清背景、目标、边界和验收标准；写不全就先不开工。
