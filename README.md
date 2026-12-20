@@ -13,7 +13,7 @@
 
 ## $ cat about
 
-<p align="center"><img src="assets/about-card.svg?v=20261220" alt="Gaster — pixel dialogue card, about in 中文 and English, auto-switching" width="880"></p>
+<p align="center"><img src="assets/about-card-sans.svg" alt="Gaster — pixel dialogue card, about in 中文 and English, auto-switching" width="880"></p>
 
 <details>
 <summary><code>$ cat about.txt</code> · 中文 / English 全文</summary>
