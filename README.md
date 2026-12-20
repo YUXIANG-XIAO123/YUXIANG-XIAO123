@@ -1,7 +1,7 @@
-<p align="center"><img src="assets/terminal.svg" alt="Sans terminal-style introduction card" width="880"></p>
+<p align="center"><img src="assets/terminal.svg" alt="Gaster terminal-style introduction card" width="880"></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2200&pause=1400&color=7EE787&background=0D1117&center=true&vCenter=true&width=760&height=130&lines=Sans+%C2%B7+Architect+%40+VeriLens+%C2%B7+%E6%98%8E%E9%89%B4;backend+systems+%C2%B7+image+forensics+%C2%B7+frontend;issue+%E2%86%92+contract+%E2%86%92+split+%E2%86%92+pr+%E2%86%92+review+%E2%86%92+test+%E2%86%92+merge;build+small+%C2%B7+verify+each+piece+%C2%B7+keep+it+traceable" alt="Typing lines: Sans · Architect @ VeriLens · 明鉴; backend systems · image forensics · frontend; issue → contract → split → pr → review → test → merge; build small · verify each piece · keep it traceable" width="760" height="130">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2200&pause=1400&color=7EE787&background=0D1117&center=true&vCenter=true&width=760&height=130&lines=Gaster+%C2%B7+Architect+%40+VeriLens+%C2%B7+%E6%98%8E%E9%89%B4;backend+systems+%C2%B7+image+forensics+%C2%B7+frontend;issue+%E2%86%92+contract+%E2%86%92+split+%E2%86%92+pr+%E2%86%92+review+%E2%86%92+test+%E2%86%92+merge;build+small+%C2%B7+verify+each+piece+%C2%B7+keep+it+traceable" alt="Typing lines: Gaster · Architect @ VeriLens · 明鉴; backend systems · image forensics · frontend; issue → contract → split → pr → review → test → merge; build small · verify each piece · keep it traceable" width="760" height="130">
 </p>
 
 <p align="center">
@@ -13,14 +13,14 @@
 
 ## $ cat about
 
-<p align="center"><img src="assets/about-card.svg" alt="Sans — pixel dialogue card, about in 中文 and English, auto-switching" width="880"></p>
+<p align="center"><img src="assets/about-card.svg?v=20261220" alt="Gaster — pixel dialogue card, about in 中文 and English, auto-switching" width="880"></p>
 
 <details>
 <summary><code>$ cat about.txt</code> · 中文 / English 全文</summary>
 
 ```
 # 中文
-我是 Sans，主要写后端，同时也写前端。服务主要用 Python、FastAPI，
+我是 Gaster，主要写后端，同时也写前端。服务主要用 Python、FastAPI，
 界面用 Vue 3，并把模型能力接进业务流程里。现在主要关注两个方向：
 图像证据筛查、多智能体系统。写代码时会以自己设计的流程将整体拆成小块，
 让每块都能单独验证，无论审计还是修改都规范化。
@@ -29,7 +29,7 @@ PostgreSQL 存数据，PyTorch 做模型训练和推理；Docker 打包运行环
 Linux 上部署和看日志，改动都走 Git 提交；我的工作流程在下一节。
 
 # English
-I'm Sans. I mainly work on the backend, and I also write frontends.
+I'm Gaster. I mainly work on the backend, and I also write frontends.
 Services are mainly built with Python and FastAPI, interfaces with Vue 3,
 and I wire model capabilities into business workflows. Right now I focus
 on two areas: image evidence screening and multi-agent systems. In code I
