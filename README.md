@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/terminal.svg" alt="Gaster terminal-style introduction card" width="880"></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2200&pause=1400&color=7EE787&background=0D1117&center=true&vCenter=true&width=760&height=130&lines=Gaster+%C2%B7+Architect+%40+VeriLens+%C2%B7+%E6%98%8E%E9%89%B4;backend+systems+%C2%B7+image+forensics+%C2%B7+frontend;issue+%E2%86%92+contract+%E2%86%92+split+%E2%86%92+pr+%E2%86%92+review+%E2%86%92+test+%E2%86%92+merge;build+small+%C2%B7+verify+each+piece+%C2%B7+keep+it+traceable" alt="Typing lines: Gaster · Architect @ VeriLens · 明鉴; backend systems · image forensics · frontend; issue → contract → split → pr → review → test → merge; build small · verify each piece · keep it traceable" width="760" height="130">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2200&pause=1400&color=7EE787&background=0D1117&center=true&vCenter=true&width=760&height=130&lines=Gaster+%C2%B7+Architect+%40+VeriLens+%C2%B7+%E6%98%8E%E9%89%B4;backend+systems+%C2%B7+image+forensics+%C2%B7+frontend;issue+%E2%86%92+contract+%E2%86%92+split+%E2%86%92+pr+%E2%86%92+review+%E2%86%92+test+%E2%86%92+merge;question+the+pixels+%C2%B7+verify+the+claim+%C2%B7+keep+the+record" alt="Typing lines: Gaster · Architect @ VeriLens · 明鉴; backend systems · image forensics · frontend; issue → contract → split → pr → review → test → merge; build small · verify each piece · keep it traceable" width="760" height="130">
 </p>
 
 <p align="center">
